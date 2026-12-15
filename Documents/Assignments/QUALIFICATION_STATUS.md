@@ -30,6 +30,12 @@ Summative feedback:
 
 **Diagnosis:** this is a presentation failure, not a knowledge failure. Every other AC in the unit passed, several with strong commendation. The content the assessor asks for already exists in the working files as Figures 1–8; it was never assembled into a structured plan inside AC3.1 itself, which was submitted as six prose paragraphs (Why this area of work · Resources · Budget · Communication · Contingency · A plan rather than an ambition).
 
+## Resubmission logistics (confirmed by centre, 15 Dec 2026)
+
+- **Deadline: 15 January 2027.** Resubmission set up on the Teams page.
+- The assessment brief prescribes eleven plan sections tagged AC3.1. The original submission covered four, with three partial and four entirely absent. That is the referral, fully explained.
+- **The CMI template is optional.** Brief, page 6: "The plan may be presented in a format of your choice or using the CMI template provided, ensuring that all Assessment Criteria are addressed." No operational plan template exists in the blank Unit 553 booklet or the unit learning material.
+
 ## Resubmission requirement — applies to the AC3.1 rework
 
 CMI mark sheet instruction, on every sheet:
@@ -37,6 +43,14 @@ CMI mark sheet instruction, on every sheet:
 > For resubmissions please ensure amendments are submitted in blue for the first referral submission and red for the second referral submission; to differentiate from the original/previous submission.
 
 **All new or amended AC3.1 text must be in BLUE.** This is the first referral for Unit 553. Nothing else in the booklet should be touched or recoloured.
+
+Centre guidance adds three rules that shape the approach:
+
+- **Do not delete original work.** Anything replaced is struck through, with the revision beneath it in blue.
+- **Do not amend criteria already passed** — doing so may require them to be reassessed.
+- **The original work must remain visible.**
+
+Consequence: the rework is **purely additive**. The original AC3.1 narrative stays untouched in black, and the structured plan is added beneath it in blue. No strikethrough is needed because nothing is removed.
 
 ## Recurring developmental feedback (passed units)
 
